@@ -5,6 +5,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arthur Cardoso - Relíquias Forjadas</title>
+  <meta name="description" content="Projetos de Arthur Cardoso: app Android Habitarium, sistema de pedidos Raízes do Cerrado, plataforma DevLab e APIs em .NET, NestJS e Spring Boot.">
+  <meta name="author" content="Arthur Cardoso das Dores">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Arthur Cardoso · Portfólio">
+  <meta property="og:title" content="Projetos · Arthur Cardoso">
+  <meta property="og:description" content="Projetos de Arthur Cardoso: app Android Habitarium, sistema de pedidos Raízes do Cerrado, plataforma DevLab e APIs em .NET, NestJS e Spring Boot.">
+  <meta property="og:url" content="https://arthur-cardoso0.github.io/Curr-culo-em-Site/Atividades.html">
+  <meta property="og:image" content="https://arthur-cardoso0.github.io/Curr-culo-em-Site/fotos/Raizes-Web.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="shortcut icon" type="image/png" href="fotos/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,62 +31,157 @@
       <p class="section-intro">Artefatos construídos durante a jornada. Clique nas imagens para inspecionar cada relíquia.</p>
       <a href="https://github.com/Arthur-Cardoso0" target="_blank" rel="noopener" class="botao github-btn">
         <i class="fa-brands fa-github"></i> Abrir Arsenal no GitHub ↗</a>
-      <div class="cards-grid">
-        <article class="card">
 
-          <div class="card-img-wrap"><img src="fotos/Jornal.jpg" alt="Dashboard de Análise de Dados"></div>
-          <div class="card-body"><span class="card-tag">✦ RELÍQUIA ACADÊMICA</span>
-            <h2>Dashboard para Análise e Categorização de Dados</h2>
-            <p>Projeto com Estatística, Ciência de Dados e Inteligência Artificial, integrando ensino e práticaprofissional.</p>
-            <a href="https://www.unifan.edu.br/noticias/alunos-de-engenharia-de-software-e-de-seguranca-da-informacao-desenvolvem-dashboard-para-analise-e-categorizacao-de-dados/"
-            target="_blank" rel="noopener" class="card-link">Ler o registro ↗</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-img-wrap"><img src="fotos/TaskTracker.png" alt="TaskTracker"></div>
-          <div class="card-body"><span class="card-tag">✦ ARTEFATO FULL-STACK</span>
-            <h2>TaskTracker</h2>
-            <p>Aplicação full-stack em <strong>ASP.NET Core MVC</strong>, autenticação com privilégios Admin/User e PostgreSQL via EF Core.</p>
-              <a href="https://github.com/Arthur-Cardoso0/TaskTracker" target="_blank"
-              rel="noopener" class="card-link">Inspecionar no GitHub ↗</a>
-              <a href="https://tasktracker-production-0ec8.up.railway.app/" target="_blank" rel="noopener"
-              class="card-link">Atravessar o Portão ↗</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-img-wrap"><img src="fotos/Trabalho-React.jpeg" alt="Trabalho React"></div>
-          <div class="card-body"><span class="card-tag">✦ ARTEFATO WEB</span>
-            <h2>Catálogo - React</h2>
-            <p>Aplicação web em <strong>Next.js (React)</strong>, com componentes reutilizáveis e estilização CSS.</p>
-            <a href="https://github.com/Arthur-Cardoso0/Trabalho-P2-Web" target="_blank" rel="noopener"
-            class="card-link">Inspecionar no GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-img-wrap"><img src="fotos/Api-cinema.jpeg" alt="API Cinema"></div>
-          <div class="card-body"><span class="card-tag">✦ ARTEFATO BACKEND</span>
-            <h2>API - Cinema</h2>
-            <p>API REST para filmes, salas, sessões, ingressos e lanches, construída com <strong>NestJS</strong>,
-              <strong>Prisma</strong> e <strong>PostgreSQL</strong>, documentada com Swagger.</p>
-              <a href="https://github.com/Arthur-Cardoso0/API-cinema" target="_blank" rel="noopener"
-              class="card-link">Inspecionar no GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-img-wrap"><img src="fotos/payflow-API.png" alt="PayFlow API - Carteira Digital"></div>
-          <div class="card-body"><span class="card-tag">✦ ARTEFATO JAVA</span>
-            <h2>API - Carteira Digital</h2>
-            <p>API REST em <strong>Java + Spring Boot</strong> para contas digitais, transferências P2P e pagamentos, com PostgreSQL e Swagger.</p>
-              <a href="https://github.com/Arthur-Cardoso0/payflow" target="_blank"
-              rel="noopener" class="card-link">Inspecionar no GitHub ↗</a>
-          </div>
-        </article>
-
+      <div class="filtros" role="group" aria-label="Filtrar projetos por tipo">
+        <span class="filtros-label">Escolha sua classe:</span>
+        <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="filtro" data-filtro="fullstack" aria-pressed="false">Full-stack</button>
+        <button type="button" class="filtro" data-filtro="mobile" aria-pressed="false">Mobile</button>
+        <button type="button" class="filtro" data-filtro="web" aria-pressed="false">Web</button>
+        <button type="button" class="filtro" data-filtro="backend" aria-pressed="false">Backend</button>
+        <button type="button" class="filtro" data-filtro="dados" aria-pressed="false">Dados</button>
       </div>
+
+      <!-- ===== Destaques ===== -->
+      <div class="grupo-projetos">
+        <h2 class="grupo-titulo">✦ Relíquias Lendárias</h2>
+        <div class="destaques">
+
+          <article class="card card-destaque" data-tipo="fullstack mobile backend">
+            <div class="card-img-wrap">
+              <img src="fotos/Habitarium-App.jpeg" alt="Habitarium - Tela inicial do app Android" class="img-mobile"
+                data-galeria="fotos/Habitarium-App.jpeg|fotos/Habitarium-API.jpeg">
+              <span class="galeria-badge"><i class="fa-regular fa-images"></i> 2</span>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">✦ ARTEFATO MOBILE · FULL-STACK</span>
+              <h2>Habitarium</h2>
+              <p>App Android para consultar materiais de construção, comparar até 3 produtos lado a lado e montar orçamentos exportáveis em PDF. O catálogo e o login vêm de uma API própria, publicada na nuvem.</p>
+              <ul class="tech-list">
+                <li>Kotlin</li><li>Jetpack Compose</li><li>Retrofit</li><li>ASP.NET Core</li><li>EF Core</li><li>PostgreSQL</li><li>JWT</li><li>Docker</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com/Arthur-Cardoso0/Projeto-Mobile" target="_blank" rel="noopener" class="card-link"><i class="fa-brands fa-android"></i> App no GitHub ↗</a>
+                <a href="https://github.com/Arthur-Cardoso0/API-HABITARIUM" target="_blank" rel="noopener" class="card-link"><i class="fa-solid fa-server"></i> API no GitHub ↗</a>
+                <a href="https://api-habitarium-biho.onrender.com/swagger/index.html" target="_blank" rel="noopener" class="card-link"><span class="online-dot"></span> Swagger ao vivo ↗</a>
+              </div>
+              <p class="card-nota">A API roda no plano gratuito do Render: o primeiro acesso pode levar cerca de 1 minuto.</p>
+            </div>
+          </article>
+
+          <article class="card card-destaque" data-tipo="fullstack web backend">
+            <div class="card-img-wrap">
+              <img src="fotos/Raizes-Web.jpeg" alt="Raízes do Cerrado - Catálogo de produtos" class="img-top"
+                data-galeria="fotos/Raizes-Web.jpeg|fotos/Raizes-API.png">
+              <span class="galeria-badge"><i class="fa-regular fa-images"></i> 2</span>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">✦ RELÍQUIA DE EXTENSÃO · FULL-STACK</span>
+              <h2>Raízes do Cerrado</h2>
+              <p>Catálogo e pedidos para um feirante parceiro, com retirada na feira às quartas e sábados. Inclui carrinho, aviso LGPD e painel administrativo com pedidos, produtos, mensagens e o relatório "o que levar para a feira".</p>
+              <ul class="tech-list">
+                <li>React</li><li>TypeScript</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>Zod</li><li>Vitest</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://poo-3-p2-web.vercel.app" target="_blank" rel="noopener" class="card-link"><span class="online-dot"></span> Site ao vivo ↗</a>
+                <a href="https://github.com/Arthur-Cardoso0/POO3-P2-WEB" target="_blank" rel="noopener" class="card-link"><i class="fa-solid fa-display"></i> Front no GitHub ↗</a>
+                <a href="https://github.com/Arthur-Cardoso0/POO3-P2-API" target="_blank" rel="noopener" class="card-link"><i class="fa-solid fa-server"></i> API no GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card-destaque" data-tipo="web">
+            <div class="card-img-wrap">
+              <img src="fotos/DevLab.png" alt="DevLab - Plataforma de estudos de programação" class="img-top">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">✦ GRIMÓRIO DE ESTUDOS</span>
+              <h2>DevLab</h2>
+              <p>Plataforma de estudos com trilhas de JavaScript, TypeScript e C#/.NET divididas por nível, com simulados, laboratório de exercícios, certificados e um tutor com IA. Tudo roda no navegador.</p>
+              <ul class="tech-list">
+                <li>JavaScript</li><li>HTML</li><li>CSS</li><li>Google Gemini</li><li>GitHub Pages</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://arthur-cardoso0.github.io/DevLab/" target="_blank" rel="noopener" class="card-link"><span class="online-dot"></span> Site ao vivo ↗</a>
+                <a href="https://github.com/Arthur-Cardoso0/DevLab" target="_blank" rel="noopener" class="card-link"><i class="fa-brands fa-github"></i> Código no GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ===== Demais projetos ===== -->
+      <div class="grupo-projetos">
+        <h2 class="grupo-titulo">✦ Outras Relíquias</h2>
+        <div class="cards-grid">
+
+          <article class="card" data-tipo="fullstack web backend">
+            <div class="card-img-wrap"><img src="fotos/TaskTracker.png" alt="TaskTracker"></div>
+            <div class="card-body"><span class="card-tag">✦ ARTEFATO FULL-STACK</span>
+              <h2>TaskTracker</h2>
+              <p>Aplicação full-stack com autenticação e privilégios Admin/User.</p>
+              <ul class="tech-list"><li>ASP.NET Core MVC</li><li>EF Core</li><li>PostgreSQL</li></ul>
+              <div class="card-links">
+                <a href="https://tasktracker-production-0ec8.up.railway.app/" target="_blank" rel="noopener" class="card-link"><span class="online-dot"></span> Ao vivo ↗</a>
+                <a href="https://github.com/Arthur-Cardoso0/TaskTracker" target="_blank" rel="noopener" class="card-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tipo="backend">
+            <div class="card-img-wrap"><img src="fotos/payflow-API.png" alt="PayFlow API - Carteira Digital"></div>
+            <div class="card-body"><span class="card-tag">✦ ARTEFATO JAVA</span>
+              <h2>API - Carteira Digital</h2>
+              <p>API REST para contas digitais, transferências P2P e pagamentos.</p>
+              <ul class="tech-list"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Swagger</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/Arthur-Cardoso0/payflow" target="_blank" rel="noopener" class="card-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tipo="backend">
+            <div class="card-img-wrap"><img src="fotos/Api-cinema.jpeg" alt="API Cinema"></div>
+            <div class="card-body"><span class="card-tag">✦ ARTEFATO BACKEND</span>
+              <h2>API - Cinema</h2>
+              <p>API REST para filmes, salas, sessões, ingressos e lanches, documentada com Swagger.</p>
+              <ul class="tech-list"><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>Swagger</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/Arthur-Cardoso0/API-cinema" target="_blank" rel="noopener" class="card-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tipo="web">
+            <div class="card-img-wrap"><img src="fotos/Trabalho-React.jpeg" alt="Trabalho React"></div>
+            <div class="card-body"><span class="card-tag">✦ ARTEFATO WEB</span>
+              <h2>Catálogo - React</h2>
+              <p>Aplicação web com componentes reutilizáveis e estilização CSS.</p>
+              <ul class="tech-list"><li>Next.js</li><li>React</li><li>CSS</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/Arthur-Cardoso0/Trabalho-P2-Web" target="_blank" rel="noopener" class="card-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tipo="dados">
+            <div class="card-img-wrap"><img src="fotos/Jornal.jpg" alt="Dashboard de Análise de Dados"></div>
+            <div class="card-body"><span class="card-tag">✦ RELÍQUIA ACADÊMICA</span>
+              <h2>Dashboard para Análise e Categorização de Dados</h2>
+              <p>Projeto integrando ensino e prática profissional.</p>
+              <ul class="tech-list"><li>Estatística</li><li>Ciência de Dados</li><li>IA</li></ul>
+              <div class="card-links">
+                <a href="https://www.unifan.edu.br/noticias/alunos-de-engenharia-de-software-e-de-seguranca-da-informacao-desenvolvem-dashboard-para-analise-e-categorizacao-de-dados/"
+                  target="_blank" rel="noopener" class="card-link">Ler o registro ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <p class="filtro-vazio" hidden>Nenhuma relíquia desta classe foi encontrada.</p>
     </section>
   </main>
   <footer>
