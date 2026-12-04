@@ -264,6 +264,13 @@ section {
     user-select: none;
 }
 
+.level-nota {
+    color: var(--muted);
+    font-family: var(--body);
+    font-size: .85rem;
+    font-style: italic
+}
+
 .status-bars {
     margin-top: 1.7rem;
     display: grid;
