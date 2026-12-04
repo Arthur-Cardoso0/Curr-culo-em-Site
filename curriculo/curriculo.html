@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Fonte do currículo em PDF (fotos/Curriculo-Arthur-Cardoso.pdf).
+  Para gerar o PDF de novo, rode na raiz do projeto:
+  & "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="fotos\Curriculo-Arthur-Cardoso.pdf" "curriculo\curriculo.html"
+-->
+<head>
+  <meta charset="UTF-8">
+  <title>Currículo - Arthur Cardoso das Dores</title>
+  <style>
+    @page { size: A4; margin: 0 }
+    * { box-sizing: border-box; margin: 0; padding: 0 }
+    html, body { width: 210mm; height: 297mm }
+    body {
+      font-family: "Segoe UI", "Open Sans", Arial, sans-serif;
+      color: #e8edf0;
+      background: #18232a;
+      font-size: 8.9pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact
+    }
+    .pagina { display: grid; grid-template-columns: 68mm 1fr; height: 297mm; overflow: hidden }
+    a { color: inherit; text-decoration: none }
+
+    /* coluna lateral */
+    .lateral { background: #121b21; padding: 10mm 6mm 8mm 7.5mm; font-size: 8.4pt; line-height: 1.35 }
+    .foto {
+      width: 34mm; height: 34mm; border-radius: 50%; object-fit: cover; object-position: center 25%;
+      border: 3px solid #fff; display: block; margin: 0 auto 5mm
+    }
+    .lateral h2 { margin-top: 4.2mm; margin-bottom: 1.8mm; font-size: 11.5pt }
+    .lateral h2:first-of-type { margin-top: 0 }
+    .contato li { list-style: none; margin-bottom: 1.1mm; word-break: break-word }
+    .contato b { display: block; color: #7ef0b0; font-size: 7.2pt; letter-spacing: .06em; text-transform: uppercase; font-weight: 600 }
+    .edu li { list-style: none; margin-bottom: 1.6mm }
+    .edu strong { display: block; color: #fff }
+    .edu span { color: #a9b6bd; font-size: 8.2pt }
+    .skills p { margin-bottom: 1.3mm }
+    .skills b { display: block; color: #fff; font-weight: 600 }
+    .skills span { color: #c9d3d8 }
+    .inline { color: #c9d3d8 }
+
+    /* coluna principal */
+    .principal { padding: 12mm 10mm 10mm 9mm }
+    h1 { font-size: 27pt; line-height: 1.05; color: #fff; font-weight: 800; letter-spacing: -.01em }
+    .subtitulo { color: #7ef0b0; font-size: 11pt; font-weight: 600; margin: 1.5mm 0 5mm }
+    h2 {
+      color: #43e597; font-size: 12.5pt; font-weight: 800; margin: 5mm 0 2.4mm;
+      padding-bottom: 1mm; border-bottom: 1px solid #2c3b44
+    }
+    .principal > h2:first-of-type { margin-top: 0 }
+    .resumo { color: #d4dde2 }
+    .item { margin-bottom: 3.4mm }
+    .item-topo { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm }
+    .item h3 { font-size: 10pt; color: #fff; font-weight: 700 }
+    .periodo { color: #7ef0b0; font-size: 8pt; white-space: nowrap; font-weight: 600 }
+    .local { color: #a9b6bd; font-size: 8.3pt; margin-bottom: .8mm }
+    .item ul { padding-left: 4mm; color: #d4dde2 }
+    .item li { margin-bottom: .5mm }
+    .item p { color: #d4dde2 }
+    .stack { color: #7ef0b0; font-size: 7.9pt; margin-top: .6mm }
+    .links { color: #a9b6bd; font-size: 7.8pt }
+  </style>
+</head>
+
+<body>
+  <div class="pagina">
+    <aside class="lateral">
+      <img class="foto" src="../fotos/Eu.jpeg" alt="Foto de Arthur Cardoso">
+
+      <h2>Contatos</h2>
+      <ul class="contato">
+        <li><b>E-mail</b><a href="mailto:arthur.c34@hotmail.com">arthur.c34@hotmail.com</a></li>
+        <li><b>Telefone / WhatsApp</b>(62) 9 9200-1994</li>
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/arthur-cardoso4613">linkedin.com/in/arthur-cardoso4613</a></li>
+        <li><b>GitHub</b><a href="https://github.com/Arthur-Cardoso0">github.com/Arthur-Cardoso0</a></li>
+        <li><b>Portfólio</b><a href="https://arthur-cardoso0.github.io/Curr-culo-em-Site/">arthur-cardoso0.github.io/<wbr>Curr-culo-em-Site</a></li>
+        <li><b>Localização</b>Aparecida de Goiânia - GO</li>
+      </ul>
+
+      <h2>Educação</h2>
+      <ul class="edu">
+        <li><strong>Bacharelado em Engenharia de Software</strong><span>UNIFAN · 2024 - 2028 (em andamento)</span></li>
+        <li><strong>Fundamentos da criação de sites com HTML e CSS</strong><span>2025</span></li>
+        <li><strong>Cedaspy - Treinamento de Informática</strong><span>2022</span></li>
+      </ul>
+
+      <h2>Habilidades</h2>
+      <div class="skills">
+        <p><b>Linguagens</b><span>Java, C#, Kotlin, TypeScript, JavaScript, Python, SQL</span></p>
+        <p><b>Back-end</b><span>ASP.NET Core, NestJS, Spring Boot, APIs REST, JWT, Swagger</span></p>
+        <p><b>Front-end</b><span>React, Next.js, HTML, CSS</span></p>
+        <p><b>Mobile</b><span>Android, Jetpack Compose, Retrofit</span></p>
+        <p><b>Dados e ferramentas</b><span>PostgreSQL, MySQL, Prisma, EF Core, Docker, Git, GitHub</span></p>
+      </div>
+
+      <h2>Competências</h2>
+      <p class="inline">Trabalho em equipe · Comunicação · Resolução de problemas · Organização</p>
+
+      <h2>Idiomas</h2>
+      <p class="inline">Português (nativo) · Inglês · Espanhol</p>
+    </aside>
+
+    <main class="principal">
+      <h1>Arthur Cardoso<br>das Dores</h1>
+      <p class="subtitulo">Estudante de Engenharia de Software · Desenvolvedor em formação</p>
+
+      <h2>Objetivo</h2>
+      <p class="resumo">Atuar em desenvolvimento de software, construindo sistemas completos, do banco de dados à
+        interface. Tenho projetos com apps Android em Kotlin, APIs REST em ASP.NET Core, NestJS e Spring Boot e
+        interfaces web em React e TypeScript, e busco evoluir em arquitetura, testes e infraestrutura em projetos reais.</p>
+
+      <h2>Experiências</h2>
+      <div class="item">
+        <div class="item-topo"><h3>Estagiário de SAC</h3><span class="periodo">Ago 2026 - Atual</span></div>
+        <p class="local">BRGAAP Corporation</p>
+        <ul>
+          <li>Registro de solicitações e apoio na comunicação com clientes.</li>
+          <li>Acompanhamento e organização de chamados e demandas de atendimento.</li>
+          <li>Atualização de registros e documentos de suporte e apoio às rotinas da equipe.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-topo"><h3>Estagiário de Suporte de TI</h3><span class="periodo">Jun 2026 - Jul 2026</span></div>
+        <p class="local">Apoiar Gestão</p>
+        <ul>
+          <li>Atendimento a usuários por acesso remoto, help desk e solução de problemas técnicos.</li>
+          <li>Instalação de softwares, configuração de ambientes e manutenção preventiva e corretiva.</li>
+          <li>Uso de SQL para consulta de dados, automação de tarefas e otimização de processos.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-topo"><h3>Jovem Aprendiz</h3><span class="periodo">Fev 2024 - Jul 2024</span></div>
+        <p class="local">Renapsi / Demà Jovem</p>
+        <ul>
+          <li>Organização de documentos, atualização de planilhas e apoio em conciliação bancária e relatórios.</li>
+          <li>Atendimento a colegas e clientes e apoio em reuniões e sistemas de gestão.</li>
+        </ul>
+      </div>
+
+      <h2>Projetos</h2>
+      <div class="item">
+        <div class="item-topo"><h3>Habitarium - App Android + API</h3></div>
+        <p>App para consultar materiais de construção, comparar produtos e gerar orçamentos em PDF, com API própria
+          publicada na nuvem e autenticação JWT.</p>
+        <p class="stack">Kotlin · Jetpack Compose · Retrofit · ASP.NET Core · EF Core · PostgreSQL · Docker</p>
+      </div>
+      <div class="item">
+        <div class="item-topo"><h3>Raízes do Cerrado - Sistema de pedidos</h3><span class="periodo">Projeto de extensão</span></div>
+        <p>Catálogo e pedidos para um feirante parceiro, com painel administrativo, relatórios, perfis de acesso e
+          adequação à LGPD.</p>
+        <p class="stack">React · TypeScript · NestJS · Prisma · PostgreSQL · Zod · Vitest</p>
+      </div>
+      <div class="item">
+        <div class="item-topo"><h3>DevLab - Plataforma de estudos</h3></div>
+        <p>Trilhas de JavaScript, TypeScript e C#/.NET com simulados, exercícios, certificados e tutor com IA.</p>
+        <p class="stack">JavaScript · HTML · CSS · Google Gemini</p>
+      </div>
+      <div class="item">
+        <div class="item-topo"><h3>Outros projetos</h3></div>
+        <p>TaskTracker (ASP.NET Core MVC), API de carteira digital (Java + Spring Boot), API de cinema (NestJS) e
+          dashboard de análise de dados (projeto acadêmico).</p>
+      </div>
+      <p class="links">Todos os projetos com código e demonstração no portfólio e no GitHub.</p>
+    </main>
+  </div>
+</body>
+
+</html>
